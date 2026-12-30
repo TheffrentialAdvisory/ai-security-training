@@ -13,7 +13,7 @@ You will use the OWASP GenAI Security Project's guidance, mainly the Top 10 for 
 
 The central design principle of the module is **design for a model that will sometimes fail**. Prompts can describe the behavior you want, but identity, policy, and authorization outside the model decide what the system can actually do.
 
-**Framework currency (17 December 2026):** This module uses the OWASP Top 10 for LLM Applications 2026, released in August 2026, and the OWASP Top 10 for Agentic Applications (Version 2026), released in December 2025. The 2026 LLM list keeps the same ten risk areas as 2025 but reorders, renames, and widens several of them. The Agentic Top 10 still refers to LLM risks by their 2025 codes, so always quote the year with a code (for example LLM01:2026). OWASP documents are community awareness guidance, not standards or legal requirements. Check genai.owasp.org before each course delivery.
+**Framework currency (December 2026):** This module uses the OWASP Top 10 for LLM Applications 2026, released in August 2026, and the OWASP Top 10 for Agentic Applications (Version 2026), released in December 2025. The 2026 LLM list keeps the same ten risk areas as 2025 but reorders, renames, and widens several of them. The Agentic Top 10 still refers to LLM risks by their 2025 codes, so always quote the year with a code (for example LLM01:2026). OWASP documents are community awareness guidance, not standards or legal requirements. Check genai.owasp.org before each course delivery.
 
 **Lab note:** No LLM, RAG, or agent infrastructure is required for this module. All exercises are paper-based design reviews, tabletop analysis, and test-plan design.
 
