@@ -1,6 +1,6 @@
 # AI Security Architecture, Threat Modeling and Enterprise Risk Management
 
-A free, self-paced training program in 12 modules. It teaches you how to secure enterprise AI systems, from a read-only RAG assistant to AI agents that take actions, and ends with a capstone design that you defend to a panel.
+A free, self-paced training program in 12 modules. It teaches you how to secure enterprise AI systems, from a read-only RAG assistant to AI agents that take actions, and ends with a capstone.
 
 **Author:** Olatunji Osunji | Theffrentials Advisory  
 **Repository:** https://github.com/TheffrentialAdvisory/  
