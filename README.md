@@ -8,7 +8,7 @@ A free, self-paced training program in 12 modules. It teaches you how to secure 
 
 ## Who it is for
 
-Security architects, AI and ML practitioners, risk and compliance professionals, and technology leaders. The labs are paper-based, so you need no AI infrastructure to do them.
+Security Architects, AI and ML practitioners, Risk and Compliance professionals, and technology leaders. The labs are paper-based, so you need no AI infrastructure to do them.
 
 ## What you will learn
 
@@ -16,9 +16,7 @@ Security architects, AI and ML practitioners, risk and compliance professionals,
 - How to use NIST AI RMF, the OWASP GenAI and Agentic risks, MITRE ATLAS, and MAESTRO to find and rank threats.
 - How to design controls that still hold when the model is fooled.
 - How to test, govern, and operate an AI system, including the regulatory side.
-- How to design a two-agent system end to end, and defend the design.
-
-The central ideas are **"The model generates. The application governs."** and **"Design for a model that will sometimes fail."**
+- How to design security architecture for a two-agent system.
 
 ## The modules
 
